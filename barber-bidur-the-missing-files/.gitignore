@@ -1,0 +1,6 @@
+output/
+assets/clips/*
+assets/audio/*
+assets/keyframes/*
+!assets/**/.gitkeep
+__pycache__/
