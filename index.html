@@ -270,6 +270,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .facts-row b{font-family:var(--cond);font-weight:400;font-size:48px;line-height:1;background:var(--goldgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .facts-row b.he{font-family:var(--heb);font-weight:700;font-size:36px}
 .facts-row em{font-family:var(--mark);font-size:28px;line-height:1.1;color:var(--lilac)}
+.facts-row .fit{justify-content:flex-end;align-items:flex-start}
+.fit-btn{min-height:52px;padding:0 22px;letter-spacing:.05em;white-space:nowrap}
 .prog .link{justify-self:start}
 @media (min-width:960px){
   .prog{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px 72px;align-items:center}
@@ -1072,7 +1074,7 @@ h2 .chr.kpunch,.p97 h2 .gold.kpunch{transform-origin:right center}
         <h3 lang="en">Foundations</h3>
         <ul><li>מבנה הראש ונקודות ייחוס</li><li>משקל, תנועה וצורה</li><li>בסיס Spectrum Fade</li><li>אבחון לקוח ב-7 שלבים</li></ul>
         <p class="who">למי שמתחיל מאפס, או מספר כבר אבל עדיין מנחש.</p>
-        <div class="facts-row"><div><small>מחיר</small><b>₪7,000</b></div><div><small>קבוצה</small><em>עד 4 תלמידים</em></div></div>
+        <div class="facts-row"><div><small>קבוצה</small><em>עד 4 תלמידים</em></div><div class="fit"><a class="btn fit-btn" href="#contact" data-fit>לבדיקת התאמה <span class="ar">←</span></a></div></div>
         <a class="link" href="#contact">להרשמה והתאמה <span>←</span></a>
       </article>
       <article class="prog">
@@ -1086,7 +1088,7 @@ h2 .chr.kpunch,.p97 h2 .gold.kpunch{transform-origin:right center}
         <h3 lang="en">Picasso Legacy</h3>
         <ul><li>DFS Formula מול Vidal Sassoon, ואיך לשלב ביניהן</li><li>צורות פנים והתאמת תספורת</li><li>חיתוך מתקדם</li><li>חשיבה עסקית ומיתוג אישי</li></ul>
         <p class="who">לספרים עובדים שרוצים להפוך לסמכות בתחום.</p>
-        <div class="facts-row"><div><small>מחיר</small><b>₪7,500</b></div><div><small>קבוצה</small><em>עד 4 תלמידים</em></div></div>
+        <div class="facts-row"><div><small>קבוצה</small><em>עד 4 תלמידים</em></div><div class="fit"><a class="btn fit-btn" href="#contact" data-fit>לבדיקת התאמה <span class="ar">←</span></a></div></div>
         <a class="link" href="#contact">להרשמה והתאמה <span>←</span></a>
       </article>
       <article class="prog">
@@ -1100,7 +1102,7 @@ h2 .chr.kpunch,.p97 h2 .gold.kpunch{transform-origin:right center}
         <h3>ליווי מקצועי</h3>
         <ul><li>מפגש ראשון של אבחון ותוכנית אישית</li><li>עבודה על מה שעוצר אותך</li><li>מקצוע, שיווק ומכירה</li></ul>
         <p class="who">למי שרוצה תוכנית שבנויה רק בשבילו.</p>
-        <div class="facts-row"><div><small>מחיר</small><b class="he">בהתאמה אישית</b></div><div><small>פורמט</small><em>אחד על אחד</em></div></div>
+        <div class="facts-row"><div><small>פורמט</small><em>אחד על אחד</em></div><div class="fit"><a class="btn fit-btn" href="#contact" data-fit>לבדיקת התאמה <span class="ar">←</span></a></div></div>
         <a class="link" href="#contact">להרשמה והתאמה <span>←</span></a>
       </article>
     </div>
@@ -1428,9 +1430,9 @@ h2 .chr.kpunch,.p97 h2 .gold.kpunch{transform-origin:right center}
     var qz=$('#quiz'),fb=$('#quizFallback');if(!qz)return;
     var steps=$$('.qz',qz),res=$('.qz-res',qz),dots=$$('.quiz-prog i',qz),sc;
     var T={
-      f:{n:'Foundations',en:1,why:'למי שמתחיל מאפס, או מספר כבר אבל עדיין מנחש. מבנה הראש ונקודות ייחוס, משקל, תנועה וצורה, בסיס Spectrum Fade ואבחון לקוח ב-7 שלבים.',price:'₪7,000 · עד 4 תלמידים · עד 12 תשלומים'},
-      l:{n:'Picasso Legacy',en:1,why:'לספרים עובדים שרוצים להפוך לסמכות בתחום. DFS Formula מול Vidal Sassoon, צורות פנים והתאמת תספורת, חיתוך מתקדם וחשיבה עסקית.',price:'₪7,500 · עד 4 תלמידים · עד 12 תשלומים'},
-      m:{n:'ליווי מקצועי',en:0,why:'למי שרוצה תוכנית שבנויה רק בשבילו. מפגש אבחון ותוכנית אישית, עבודה על מה שעוצר אותך, מקצוע, שיווק ומכירה.',price:'מחיר בהתאמה אישית · אחד על אחד'}};
+      f:{n:'Foundations',en:1,why:'למי שמתחיל מאפס, או מספר כבר אבל עדיין מנחש. מבנה הראש ונקודות ייחוס, משקל, תנועה וצורה, בסיס Spectrum Fade ואבחון לקוח ב-7 שלבים.',price:'עד 4 תלמידים · עד 12 תשלומים'},
+      l:{n:'Picasso Legacy',en:1,why:'לספרים עובדים שרוצים להפוך לסמכות בתחום. DFS Formula מול Vidal Sassoon, צורות פנים והתאמת תספורת, חיתוך מתקדם וחשיבה עסקית.',price:'עד 4 תלמידים · עד 12 תשלומים'},
+      m:{n:'ליווי מקצועי',en:0,why:'למי שרוצה תוכנית שבנויה רק בשבילו. מפגש אבחון ותוכנית אישית, עבודה על מה שעוצר אותך, מקצוע, שיווק ומכירה.',price:'אחד על אחד · תוכנית אישית'}};
     function show(i,focus){
       steps.forEach(function(s,j){s.hidden=j!==i;s._busy=false;});res.hidden=i<steps.length;
       dots.forEach(function(d,j){d.classList.toggle('on',j<=i);});
@@ -1452,7 +1454,7 @@ h2 .chr.kpunch,.p97 h2 .gold.kpunch{transform-origin:right center}
       setTimeout(function(){if(i+1<steps.length)show(i+1,true);else result();},280);
     });});});
     $('.qz-again',res).addEventListener('click',function(){reset(true);});
-    qz.hidden=false;if(fb)fb.hidden=true;
+    qz.hidden=false;if(fb)fb.hidden=true;$$('[data-fit]').forEach(function(b){b.href='#quiz';});
     reset(false);
   });
 
